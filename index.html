@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HealthPluss</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="#home" class="logo">Health<span>Pluss</span></a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="cartButton" class="cart-button">Cart <span id="cartCount">0</span></button>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>Your health, delivered to your door</h1>
+      <p>Order trusted medicine and wellness products online from a licensed pharmacy and get them delivered fast</p>
+      <a href="#shop" class="button">Shop medicine</a>
+    </div>
+    <img src="hero.svg" alt="Medicine bottle and tablets" class="hero-image">
+  </section>
+
+  <section id="about" class="about">
+    <h2>About HealthPluss</h2>
+    <p class="about-intro">We are an online pharmacy that makes getting the right medicine simple, safe and affordable</p>
+    <div class="about-grid">
+      <div class="about-card">
+        <h3>Genuine products</h3>
+        <p>Every item is sourced from licensed suppliers and checked before it reaches you</p>
+      </div>
+      <div class="about-card">
+        <h3>Fast delivery</h3>
+        <p>Order from your phone or computer and receive your medicine where you are</p>
+      </div>
+      <div class="about-card">
+        <h3>Expert advice</h3>
+        <p>Our pharmacists are ready to answer questions about your medication</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="shop" class="shop">
+    <h2>Shop medicine</h2>
+    <div class="shop-controls">
+      <input type="text" id="searchInput" placeholder="Search for a medicine">
+      <select id="categorySelect">
+        <option value="All">All categories</option>
+      </select>
+    </div>
+    <p id="shopMessage" class="shop-message"></p>
+    <div id="medicineList" class="medicine-list"></div>
+  </section>
+
+  <aside id="cartPanel" class="cart-panel">
+    <div class="cart-header">
+      <h3>Your cart</h3>
+      <button id="closeCartButton" class="close-button">Close</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <p class="cart-total">Total: <span id="cartTotal">KES 0</span></p>
+      <button id="checkoutButton" class="button full-width">Checkout</button>
+      <p id="checkoutMessage" class="checkout-message"></p>
+    </div>
+  </aside>
+
+  <footer id="contact" class="footer">
+    <div class="footer-grid">
+      <div>
+        <h3>HealthPluss</h3>
+        <p>Your trusted online pharmacy</p>
+      </div>
+      <div>
+        <h3>Quick links</h3>
+        <p><a href="#home">Home</a></p>
+        <p><a href="#about">About</a></p>
+        <p><a href="#shop">Shop</a></p>
+      </div>
+      <div>
+        <h3>Contact us</h3>
+        <p>Nairobi, Kenya</p>
+        <p>info@healthpluss.co.ke</p>
+        <p>Open daily 8am to 8pm</p>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 HealthPluss All rights reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

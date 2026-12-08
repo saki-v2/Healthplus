@@ -1,5 +1,3 @@
-const apiUrl = "http://localhost:3000";
-
 let allMedicines = [];
 let cartItems = JSON.parse(localStorage.getItem("spatansCart")) || [];
 
@@ -17,17 +15,17 @@ const checkoutButton = document.getElementById("checkoutButton");
 const checkoutMessage = document.getElementById("checkoutMessage");
 
 function loadMedicines() {
-  fetch(apiUrl + "/medicines")
+  fetch("db.json")
     .then(function (response) {
       return response.json();
     })
     .then(function (data) {
-      allMedicines = data;
+      allMedicines = data.medicines;
       fillCategoryOptions();
       showMedicines();
     })
     .catch(function (error) {
-      shopMessage.textContent = "Medicines could not be loaded Please make sure json-server is running";
+      shopMessage.textContent = "Medicines could not be loaded Please open the page with a local server such as Live Server";
       console.log(error);
     });
 }

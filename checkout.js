@@ -1,5 +1,3 @@
-const apiUrl = "http://localhost:3000";
-
 let cartItems = JSON.parse(localStorage.getItem("spatansCart")) || [];
 
 const emptyView = document.getElementById("emptyView");
@@ -122,7 +120,7 @@ function placeOrder(event) {
   checkoutError.hidden = true;
   setSaving(true);
 
-  fetch(apiUrl + "/orders", {
+  fetch("/orders", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(order)

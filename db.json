@@ -97,6 +97,34 @@
       ],
       "totalAmount": 380,
       "createdAt": "2026-12-08T09:09:25.843Z"
+    },
+    {
+      "id": "SPT-1796722479635",
+      "customerName": "Yvonne Kamau",
+      "customerEmail": "yk@gmail.com",
+      "customerPhone": "0723777111",
+      "items": [
+        {
+          "medicineId": 6,
+          "name": "Multivitamin Tablets",
+          "price": 850,
+          "quantity": 1
+        },
+        {
+          "medicineId": 5,
+          "name": "Vitamin C 1000mg",
+          "price": 600,
+          "quantity": 1
+        },
+        {
+          "medicineId": 4,
+          "name": "Cetirizine 10mg",
+          "price": 180,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 1630,
+      "createdAt": "2026-12-08T09:34:39.635Z"
     }
   ]
 }

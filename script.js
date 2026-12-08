@@ -1,5 +1,7 @@
+const apiUrl = "http://localhost:3000";
+
 let allMedicines = [];
-let cartItems = [];
+let cartItems = JSON.parse(localStorage.getItem("spatansCart")) || [];
 
 const medicineList = document.getElementById("medicineList");
 const searchInput = document.getElementById("searchInput");
@@ -15,17 +17,17 @@ const checkoutButton = document.getElementById("checkoutButton");
 const checkoutMessage = document.getElementById("checkoutMessage");
 
 function loadMedicines() {
-  fetch("db.json")
+  fetch(apiUrl + "/medicines")
     .then(function (response) {
       return response.json();
     })
     .then(function (data) {
-      allMedicines = data.medicines;
+      allMedicines = data;
       fillCategoryOptions();
       showMedicines();
     })
     .catch(function (error) {
-      shopMessage.textContent = "Medicines could not be loaded Please open the page with a local server such as Live Server";
+      shopMessage.textContent = "Medicines could not be loaded Please make sure json-server is running";
       console.log(error);
     });
 }
@@ -156,6 +158,7 @@ function showCart() {
 
   cartTotal.textContent = "KES " + totalPrice;
   cartCount.textContent = totalQuantity;
+  localStorage.setItem("spatansCart", JSON.stringify(cartItems));
 }
 
 function checkout() {
@@ -164,9 +167,7 @@ function checkout() {
     return;
   }
 
-  cartItems = [];
-  showCart();
-  checkoutMessage.textContent = "Thank you Your order has been placed";
+  window.location.href = "checkout.html";
 }
 
 medicineList.addEventListener("click", function (event) {
@@ -193,6 +194,58 @@ closeCartButton.addEventListener("click", function () {
 });
 
 checkoutButton.addEventListener("click", checkout);
+
+const slides = document.querySelectorAll(".slide");
+const slideDots = document.querySelectorAll(".carousel-dot");
+const previousSlideButton = document.getElementById("previousSlideButton");
+const nextSlideButton = document.getElementById("nextSlideButton");
+const heroSection = document.getElementById("home");
+let currentSlideIndex = 0;
+let slideTimer;
+
+function showSlide(slideIndex) {
+  currentSlideIndex = (slideIndex + slides.length) % slides.length;
+
+  slides.forEach(function (slide, index) {
+    slide.classList.toggle("active", index === currentSlideIndex);
+  });
+
+  slideDots.forEach(function (dot, index) {
+    dot.classList.toggle("active", index === currentSlideIndex);
+  });
+}
+
+function restartSlideTimer() {
+  clearInterval(slideTimer);
+  slideTimer = setInterval(function () {
+    showSlide(currentSlideIndex + 1);
+  }, 5000);
+}
+
+previousSlideButton.addEventListener("click", function () {
+  showSlide(currentSlideIndex - 1);
+  restartSlideTimer();
+});
+
+nextSlideButton.addEventListener("click", function () {
+  showSlide(currentSlideIndex + 1);
+  restartSlideTimer();
+});
+
+slideDots.forEach(function (dot) {
+  dot.addEventListener("click", function () {
+    showSlide(Number(dot.dataset.slide));
+    restartSlideTimer();
+  });
+});
+
+heroSection.addEventListener("mouseenter", function () {
+  clearInterval(slideTimer);
+});
+
+heroSection.addEventListener("mouseleave", restartSlideTimer);
+
+restartSlideTimer();
 
 loadMedicines();
 showCart();

@@ -1,14 +1,102 @@
 {
   "medicines": [
-    { "id": 1, "name": "Paracetamol 500mg", "category": "Pain relief", "price": 150, "description": "Relieves mild to moderate pain and reduces fever", "requiresPrescription": false },
-    { "id": 2, "name": "Ibuprofen 400mg", "category": "Pain relief", "price": 220, "description": "Eases headaches, muscle pain and inflammation", "requiresPrescription": false },
-    { "id": 3, "name": "Amoxicillin 500mg", "category": "Antibiotics", "price": 450, "description": "Treats a range of bacterial infections", "requiresPrescription": true },
-    { "id": 4, "name": "Cetirizine 10mg", "category": "Allergy", "price": 180, "description": "Relieves sneezing, itching and runny nose", "requiresPrescription": false },
-    { "id": 5, "name": "Vitamin C 1000mg", "category": "Vitamins", "price": 600, "description": "Supports the immune system every day", "requiresPrescription": false },
-    { "id": 6, "name": "Multivitamin Tablets", "category": "Vitamins", "price": 850, "description": "Daily blend of essential vitamins and minerals", "requiresPrescription": false },
-    { "id": 7, "name": "Oral Rehydration Salts", "category": "First aid", "price": 80, "description": "Replaces fluids and salts lost through diarrhoea", "requiresPrescription": false },
-    { "id": 8, "name": "Antiseptic Solution 100ml", "category": "First aid", "price": 250, "description": "Cleans cuts, scrapes and minor wounds", "requiresPrescription": false },
-    { "id": 9, "name": "Cough Syrup 100ml", "category": "Cold and flu", "price": 320, "description": "Soothes dry and chesty coughs", "requiresPrescription": false },
-    { "id": 10, "name": "Metformin 500mg", "category": "Chronic care", "price": 380, "description": "Helps manage blood sugar levels", "requiresPrescription": true }
+    {
+      "id": 1,
+      "name": "Paracetamol 500mg",
+      "category": "Pain relief",
+      "price": 150,
+      "description": "Relieves mild to moderate pain and reduces fever",
+      "requiresPrescription": false
+    },
+    {
+      "id": 2,
+      "name": "Ibuprofen 400mg",
+      "category": "Pain relief",
+      "price": 220,
+      "description": "Eases headaches, muscle pain and inflammation",
+      "requiresPrescription": false
+    },
+    {
+      "id": 3,
+      "name": "Amoxicillin 500mg",
+      "category": "Antibiotics",
+      "price": 450,
+      "description": "Treats a range of bacterial infections",
+      "requiresPrescription": true
+    },
+    {
+      "id": 4,
+      "name": "Cetirizine 10mg",
+      "category": "Allergy",
+      "price": 180,
+      "description": "Relieves sneezing, itching and runny nose",
+      "requiresPrescription": false
+    },
+    {
+      "id": 5,
+      "name": "Vitamin C 1000mg",
+      "category": "Vitamins",
+      "price": 600,
+      "description": "Supports the immune system every day",
+      "requiresPrescription": false
+    },
+    {
+      "id": 6,
+      "name": "Multivitamin Tablets",
+      "category": "Vitamins",
+      "price": 850,
+      "description": "Daily blend of essential vitamins and minerals",
+      "requiresPrescription": false
+    },
+    {
+      "id": 7,
+      "name": "Oral Rehydration Salts",
+      "category": "First aid",
+      "price": 80,
+      "description": "Replaces fluids and salts lost through diarrhoea",
+      "requiresPrescription": false
+    },
+    {
+      "id": 8,
+      "name": "Antiseptic Solution 100ml",
+      "category": "First aid",
+      "price": 250,
+      "description": "Cleans cuts, scrapes and minor wounds",
+      "requiresPrescription": false
+    },
+    {
+      "id": 9,
+      "name": "Cough Syrup 100ml",
+      "category": "Cold and flu",
+      "price": 320,
+      "description": "Soothes dry and chesty coughs",
+      "requiresPrescription": false
+    },
+    {
+      "id": 10,
+      "name": "Metformin 500mg",
+      "category": "Chronic care",
+      "price": 380,
+      "description": "Helps manage blood sugar levels",
+      "requiresPrescription": true
+    }
+  ],
+  "orders": [
+    {
+      "id": "SPT-1796720965843",
+      "customerName": "Kentrell",
+      "customerEmail": "infok@gmail.com",
+      "customerPhone": "0712345678",
+      "items": [
+        {
+          "medicineId": 10,
+          "name": "Metformin 500mg",
+          "price": 380,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 380,
+      "createdAt": "2026-12-08T09:09:25.843Z"
+    }
   ]
 }

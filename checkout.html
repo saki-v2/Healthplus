@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | Spatans</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html#home" class="logo"><svg class="logo-icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6" fill="#1d5fd1"/><path d="M12 6v12M6 12h12" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/></svg>Spa<span>tans</span></a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#shop">Shop</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="checkout-page">
+
+    <section id="emptyView" class="checkout-empty" hidden>
+      <p class="checkout-eyebrow">YOUR CART</p>
+      <h1>Your cart is empty</h1>
+      <p>Add a medicine to your cart, then return here to place a demo order</p>
+      <a href="index.html#shop" class="button">Browse the shop</a>
+    </section>
+
+    <section id="checkoutView" hidden>
+      <a href="index.html#shop" class="checkout-back">&larr; Back to shop</a>
+      <header class="checkout-heading">
+        <p class="checkout-eyebrow">ONE LAST STEP</p>
+        <h1>Checkout</h1>
+        <p>Review your selection and place a demo order</p>
+      </header>
+      <div class="checkout-demo-notice">
+        <strong>Demo checkout, no payment required</strong>
+        <p>Use sample contact details Nothing is bought and no delivery or pickup will take place</p>
+      </div>
+      <div class="checkout-layout">
+        <form id="checkoutForm" class="checkout-form">
+          <h2>Your details</h2>
+          <p>Try Alex Demo, alex@example.com, 0700000000</p>
+          <fieldset id="formFields">
+            <label for="customerName">Full name</label>
+            <input type="text" id="customerName" placeholder="Alex Demo" autocomplete="off" maxlength="80" required>
+            <label for="customerEmail">Email address</label>
+            <input type="email" id="customerEmail" placeholder="alex@example.com" autocomplete="off" maxlength="160" required>
+            <label for="customerPhone">Phone number</label>
+            <input type="tel" id="customerPhone" placeholder="0700000000" autocomplete="off" minlength="7" maxlength="25" required>
+            <label class="checkout-acknowledgement">
+              <input type="checkbox" id="demoAcknowledged" required>
+              <span>I understand this is a demo order No payment or delivery will take place</span>
+            </label>
+          </fieldset>
+          <div id="checkoutError" class="checkout-error" role="alert" hidden></div>
+          <button id="placeOrderButton" type="submit" class="button full-width">Place demo order</button>
+          <p id="checkoutStatus" class="checkout-small-note" role="status">Your cart is cleared only after the order is saved</p>
+        </form>
+        <aside class="checkout-summary">
+          <h2>Order summary</h2>
+          <p id="summaryCount"></p>
+          <ul id="summaryItems"></ul>
+          <div class="checkout-total">
+            <span>Order total</span>
+            <strong id="summaryTotal"></strong>
+          </div>
+          <p class="checkout-small-note">No payment is collected The demo order is saved to the shop database</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="confirmationView" class="checkout-confirmation" hidden>
+      <span class="checkout-success-icon" aria-hidden="true">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg>
+      </span>
+      <p class="checkout-eyebrow">DEMO ORDER SAVED</p>
+      <h1 id="confirmationHeading" tabindex="-1"></h1>
+      <p>Your demo order has been saved successfully</p>
+      <div class="checkout-reference">
+        <span>Order reference</span>
+        <strong id="orderReference"></strong>
+      </div>
+      <ul id="confirmationItems" class="checkout-confirmation-items"></ul>
+      <div class="checkout-total">
+        <span>Order total</span>
+        <strong id="confirmationTotal"></strong>
+      </div>
+      <div class="checkout-demo-notice">
+        <strong>This is a demonstration</strong>
+        <p>No payment was taken, no email was sent, and no delivery or pickup is arranged</p>
+      </div>
+      <a href="index.html#shop" class="button">Continue shopping</a>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <h3>Spatans</h3>
+        <p>Your trusted online pharmacy</p>
+      </div>
+      <div>
+        <h3>Quick links</h3>
+        <p><a href="index.html#home">Home</a></p>
+        <p><a href="index.html#about">About</a></p>
+        <p><a href="index.html#shop">Shop</a></p>
+      </div>
+      <div>
+        <h3>Contact us</h3>
+        <p class="contact-line"><svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Nairobi, Kenya</p>
+        <p class="contact-line"><svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>info@spatans.co.ke</p>
+        <p class="contact-line"><svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Open daily 8am to 8pm</p>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 Spatans All rights reserved</p>
+  </footer>
+
+  <script src="checkout.js"></script>
+</body>
+</html>

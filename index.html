@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HealthPluss</title>
+  <title>Spatans</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -12,7 +12,7 @@
 <body>
 
   <header class="navbar">
-    <a href="#home" class="logo">Health<span>Pluss</span></a>
+    <a href="#home" class="logo"><svg class="logo-icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6" fill="#1d5fd1"/><path d="M12 6v12M6 12h12" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/></svg><span>Spatans</span></a>
     <nav>
       <ul class="nav-links">
         <li><a href="#home">Home</a></li>
@@ -25,15 +25,38 @@
   </header>
 
   <section id="home" class="hero">
-    <div class="hero-text">
-      <h1>Your health, delivered to your door</h1>
-      <p>Order trusted medicine and wellness products online from a licensed pharmacy and get them delivered fast</p>
-      <a href="#shop" class="button">Shop medicine</a>
+    <div class="slide slide-one active">
+      <div class="hero-text">
+        <h1>Your health, delivered to your door</h1>
+        <p>Order trusted medicine and wellness products online from a licensed pharmacy and get them delivered fast</p>
+        <a href="#shop" class="button">Shop medicine</a>
+      </div>
+    </div>
+    <div class="slide slide-two">
+      <div class="hero-text">
+        <h1>Genuine medicine you can trust</h1>
+        <p>Every product comes from licensed suppliers so you can order with confidence</p>
+        <a href="#shop" class="button">Browse the shop</a>
+      </div>
+    </div>
+    <div class="slide slide-three">
+      <div class="hero-text">
+        <h1>Expert advice whenever you need it</h1>
+        <p>Our pharmacists are on hand to answer your questions about your medication</p>
+        <a href="#about" class="button">Learn more</a>
+      </div>
+    </div>
+    <button id="previousSlideButton" class="carousel-button previous" aria-label="Previous slide">&#8249;</button>
+    <button id="nextSlideButton" class="carousel-button next" aria-label="Next slide">&#8250;</button>
+    <div class="carousel-dots">
+      <button class="carousel-dot active" data-slide="0" aria-label="Go to slide 1"></button>
+      <button class="carousel-dot" data-slide="1" aria-label="Go to slide 2"></button>
+      <button class="carousel-dot" data-slide="2" aria-label="Go to slide 3"></button>
     </div>
   </section>
 
   <section id="about" class="about">
-    <h2>About HealthPluss</h2>
+    <h2>About Spatans</h2>
     <p class="about-intro">We are an online pharmacy that makes getting the right medicine simple, safe and affordable</p>
     <div class="about-grid">
       <div class="about-card">
@@ -79,7 +102,7 @@
   <footer id="contact" class="footer">
     <div class="footer-grid">
       <div>
-        <h3>HealthPluss</h3>
+        <h3>Spatans</h3>
         <p>Your trusted online pharmacy</p>
       </div>
       <div>
@@ -90,15 +113,14 @@
       </div>
       <div>
         <h3>Contact us</h3>
-        <p>Nairobi, Kenya</p>
-        <p>info@healthpluss.co.ke</p>
-        <p>Open daily 8am to 8pm</p>
+        <p class="contact-line"><svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Nairobi, Kenya</p>
+        <p class="contact-line"><svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>info@spatans.co.ke</p>
+        <p class="contact-line"><svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Open daily 8am to 8pm</p>
       </div>
     </div>
-    <p class="copyright">&copy; 2026 HealthPluss All rights reserved</p>
+    <p class="copyright">&copy; 2026 Spatans All rights reserved</p>
   </footer>
 
   <script src="script.js"></script>
 </body>
 </html>
-//end
